@@ -1,5 +1,6 @@
 import socket
 
+print("Version 2 - Improved Scanner")
 print("Simple Port Scanner")
 
 target = input("Enter target IP: ")
