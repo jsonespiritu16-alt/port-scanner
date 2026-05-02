@@ -12,9 +12,19 @@ python scanner.py
 
 
 
+\## Example Input
+
+127.0.0.1
+
+1
+
+100
+
+
+
 \## Features
 
-\- Scan IP and port range
+\- Scans a range of ports
 
 \- Displays open ports
 
